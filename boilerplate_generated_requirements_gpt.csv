@@ -1,0 +1,86 @@
+cluster_name,system,process,object,details,boilerplate_requirement
+Deployment Options Enhancements,system,provide,deployment options,including MSI,system shall provide users with the ability to provide deployment options including MSI
+Deployment Options Enhancements,system,provide,deployment options,PLIST,system shall provide users with the ability to provide deployment options PLIST
+Deployment Options Enhancements,system,provide,deployment options,GPO,system shall provide users with the ability to provide deployment options GPO
+Deployment Options Enhancements,system,provide,deployment options,MDM configurations,system shall provide users with the ability to provide deployment options MDM configurations
+Meeting Enhancements,The system,provide,breakout session feature,designated host,The system shall provide users with the ability to provide breakout session feature designated host
+Meeting Enhancements,The system,provide,breakout session feature,optionally,The system shall provide users with the ability to provide breakout session feature optionally
+Meeting Enhancements,The system,provide,option,designated host,The system shall provide users with the ability to provide option designated host
+Meeting Enhancements,The system,provide,option,optionally,The system shall provide users with the ability to provide option optionally
+Meeting Enhancements,The system,provide,co-host,designated host,The system shall provide users with the ability to provide co-host designated host
+Meeting Enhancements,The system,provide,co-host,optionally,The system shall provide users with the ability to provide co-host optionally
+Meeting Enhancements,The system,provide,breakout rooms,designated host,The system shall provide users with the ability to provide breakout rooms designated host
+Meeting Enhancements,The system,provide,breakout rooms,optionally,The system shall provide users with the ability to provide breakout rooms optionally
+Meeting Enhancements,The system,include,breakout session feature,designated host,The system shall provide users with the ability to include breakout session feature designated host
+Meeting Enhancements,The system,include,breakout session feature,optionally,The system shall provide users with the ability to include breakout session feature optionally
+Meeting Enhancements,The system,include,option,designated host,The system shall provide users with the ability to include option designated host
+Meeting Enhancements,The system,include,option,optionally,The system shall provide users with the ability to include option optionally
+User Authentication Enhancements,Zoom,sign in,Apple ID,by default,Zoom shall provide users with the ability to sign in Apple ID by default
+User Authentication Enhancements,Zoom,sign in,Apple ID,at the account level,Zoom shall provide users with the ability to sign in Apple ID at the account level
+User Authentication Enhancements,Zoom,sign in,authentication method,by default,Zoom shall provide users with the ability to sign in authentication method by default
+User Authentication Enhancements,Zoom,sign in,authentication method,at the account level,Zoom shall provide users with the ability to sign in authentication method at the account level
+User Authentication Enhancements,Zoom,sign in,account,by default,Zoom shall provide users with the ability to sign in account by default
+User Authentication Enhancements,Zoom,sign in,account,at the account level,Zoom shall provide users with the ability to sign in account at the account level
+User Authentication Enhancements,Zoom,enable,Apple ID,by default,Zoom shall provide users with the ability to enable Apple ID by default
+User Authentication Enhancements,Zoom,enable,Apple ID,at the account level,Zoom shall provide users with the ability to enable Apple ID at the account level
+User Authentication Enhancements,Zoom,enable,authentication method,by default,Zoom shall provide users with the ability to enable authentication method by default
+User Authentication Enhancements,Zoom,enable,authentication method,at the account level,Zoom shall provide users with the ability to enable authentication method at the account level
+User Authentication Enhancements,Zoom,enable,account,by default,Zoom shall provide users with the ability to enable account by default
+User Authentication Enhancements,Zoom,enable,account,at the account level,Zoom shall provide users with the ability to enable account at the account level
+User Authentication Enhancements,Zoom,restrict access,Apple ID,by default,Zoom shall provide users with the ability to restrict access Apple ID by default
+User Authentication Enhancements,Zoom,restrict access,Apple ID,at the account level,Zoom shall provide users with the ability to restrict access Apple ID at the account level
+User Authentication Enhancements,Zoom,restrict access,authentication method,by default,Zoom shall provide users with the ability to restrict access authentication method by default
+User Authentication Enhancements,Zoom,restrict access,authentication method,at the account level,Zoom shall provide users with the ability to restrict access authentication method at the account level
+User Authentication Enhancements,Zoom,restrict access,account,by default,Zoom shall provide users with the ability to restrict access account by default
+User Authentication Enhancements,Zoom,restrict access,account,at the account level,Zoom shall provide users with the ability to restrict access account at the account level
+User Authentication Enhancements,desktop client,sign in,Apple ID,by default,desktop client shall provide users with the ability to sign in Apple ID by default
+User Authentication Enhancements,desktop client,sign in,Apple ID,at the account level,desktop client shall provide users with the ability to sign in Apple ID at the account level
+User Authentication Enhancements,desktop client,sign in,authentication method,by default,desktop client shall provide users with the ability to sign in authentication method by default
+User Authentication Enhancements,desktop client,sign in,authentication method,at the account level,desktop client shall provide users with the ability to sign in authentication method at the account level
+User Authentication Enhancements,desktop client,sign in,account,by default,desktop client shall provide users with the ability to sign in account by default
+User Interface Enhancements,client,allow,dark mode,in the client Settings,client shall provide users with the ability to allow dark mode in the client Settings
+User Interface Enhancements,client,allow,dark mode,"without a cap of 1,000 contacts per contact group","client shall provide users with the ability to allow dark mode without a cap of 1,000 contacts per contact group"
+User Interface Enhancements,client,allow,dark mode,during a meeting,client shall provide users with the ability to allow dark mode during a meeting
+User Interface Enhancements,client,allow,dark mode,provided that the software version is 5.10.0 or higher,client shall provide users with the ability to allow dark mode provided that the software version is 5.10.0 or higher
+User Interface Enhancements,client,allow,contacts,in the client Settings,client shall provide users with the ability to allow contacts in the client Settings
+User Interface Enhancements,client,allow,contacts,"without a cap of 1,000 contacts per contact group","client shall provide users with the ability to allow contacts without a cap of 1,000 contacts per contact group"
+User Interface Enhancements,client,allow,contacts,during a meeting,client shall provide users with the ability to allow contacts during a meeting
+User Interface Enhancements,client,allow,contacts,provided that the software version is 5.10.0 or higher,client shall provide users with the ability to allow contacts provided that the software version is 5.10.0 or higher
+User Interface Enhancements,client,allow,avatar effects,in the client Settings,client shall provide users with the ability to allow avatar effects in the client Settings
+User Interface Enhancements,client,allow,avatar effects,"without a cap of 1,000 contacts per contact group","client shall provide users with the ability to allow avatar effects without a cap of 1,000 contacts per contact group"
+User Interface Enhancements,client,allow,avatar effects,during a meeting,client shall provide users with the ability to allow avatar effects during a meeting
+User Interface Enhancements,client,allow,avatar effects,provided that the software version is 5.10.0 or higher,client shall provide users with the ability to allow avatar effects provided that the software version is 5.10.0 or higher
+User Interface Enhancements,client,allow,meeting,in the client Settings,client shall provide users with the ability to allow meeting in the client Settings
+User Interface Enhancements,client,allow,meeting,"without a cap of 1,000 contacts per contact group","client shall provide users with the ability to allow meeting without a cap of 1,000 contacts per contact group"
+User Interface Enhancements,client,allow,meeting,during a meeting,client shall provide users with the ability to allow meeting during a meeting
+User Interface Enhancements,client,allow,meeting,provided that the software version is 5.10.0 or higher,client shall provide users with the ability to allow meeting provided that the software version is 5.10.0 or higher
+User Interface Enhancements,client,allow,user's face,in the client Settings,client shall provide users with the ability to allow user's face in the client Settings
+User Interface Enhancements,client,allow,user's face,"without a cap of 1,000 contacts per contact group","client shall provide users with the ability to allow user's face without a cap of 1,000 contacts per contact group"
+User Interface Enhancements,client,allow,user's face,during a meeting,client shall provide users with the ability to allow user's face during a meeting
+User Interface Enhancements,client,allow,user's face,provided that the software version is 5.10.0 or higher,client shall provide users with the ability to allow user's face provided that the software version is 5.10.0 or higher
+User Interface Enhancements,client,allow,device's camera,in the client Settings,client shall provide users with the ability to allow device's camera in the client Settings
+User Interface Enhancements,client,allow,device's camera,"without a cap of 1,000 contacts per contact group","client shall provide users with the ability to allow device's camera without a cap of 1,000 contacts per contact group"
+User Interface Enhancements,client,allow,device's camera,during a meeting,client shall provide users with the ability to allow device's camera during a meeting
+User Interface Enhancements,client,allow,device's camera,provided that the software version is 5.10.0 or higher,client shall provide users with the ability to allow device's camera provided that the software version is 5.10.0 or higher
+User Privacy Controls,Zoom chat,enable,Video Message option,by default,Zoom chat shall provide users with the ability to enable Video Message option by default
+User Privacy Controls,Zoom chat,enable,Video Message option,disabled by default,Zoom chat shall provide users with the ability to enable Video Message option disabled by default
+User Privacy Controls,Zoom chat,enable,ShowVideoMessageButton,by default,Zoom chat shall provide users with the ability to enable ShowVideoMessageButton by default
+User Privacy Controls,Zoom chat,enable,ShowVideoMessageButton,disabled by default,Zoom chat shall provide users with the ability to enable ShowVideoMessageButton disabled by default
+User Privacy Controls,Zoom chat,enable,profile photos,by default,Zoom chat shall provide users with the ability to enable profile photos by default
+User Privacy Controls,Zoom chat,enable,profile photos,disabled by default,Zoom chat shall provide users with the ability to enable profile photos disabled by default
+User Privacy Controls,Zoom chat,enable,user profile pictures,by default,Zoom chat shall provide users with the ability to enable user profile pictures by default
+User Privacy Controls,Zoom chat,enable,user profile pictures,disabled by default,Zoom chat shall provide users with the ability to enable user profile pictures disabled by default
+User Privacy Controls,Zoom chat,disable,Video Message option,by default,Zoom chat shall provide users with the ability to disable Video Message option by default
+User Privacy Controls,Zoom chat,disable,Video Message option,disabled by default,Zoom chat shall provide users with the ability to disable Video Message option disabled by default
+User Privacy Controls,Zoom chat,disable,ShowVideoMessageButton,by default,Zoom chat shall provide users with the ability to disable ShowVideoMessageButton by default
+User Privacy Controls,Zoom chat,disable,ShowVideoMessageButton,disabled by default,Zoom chat shall provide users with the ability to disable ShowVideoMessageButton disabled by default
+User Privacy Controls,Zoom chat,disable,profile photos,by default,Zoom chat shall provide users with the ability to disable profile photos by default
+User Privacy Controls,Zoom chat,disable,profile photos,disabled by default,Zoom chat shall provide users with the ability to disable profile photos disabled by default
+User Privacy Controls,Zoom chat,disable,user profile pictures,by default,Zoom chat shall provide users with the ability to disable user profile pictures by default
+User Privacy Controls,Zoom chat,disable,user profile pictures,disabled by default,Zoom chat shall provide users with the ability to disable user profile pictures disabled by default
+Webinar Reactions Management,Webinar Reactions,disable,Webinar Reactions,disabled by default,Webinar Reactions shall provide users with the ability to disable Webinar Reactions disabled by default
+Webinar Reactions Management,Webinar Reactions,disable,reactions,disabled by default,Webinar Reactions shall provide users with the ability to disable reactions disabled by default
+Webinar Reactions Management,Webinar Reactions,disable,meetings,disabled by default,Webinar Reactions shall provide users with the ability to disable meetings disabled by default
+Webinar Reactions Management,Webinar Reactions,disable,webinars,disabled by default,Webinar Reactions shall provide users with the ability to disable webinars disabled by default
+Webinar Reactions Management,Webinar Reactions,control,Webinar Reactions,disabled by default,Webinar Reactions shall provide users with the ability to control Webinar Reactions disabled by default
+Webinar Reactions Management,Webinar Reactions,control,reactions,disabled by default,Webinar Reactions shall provide users with the ability to control reactions disabled by default

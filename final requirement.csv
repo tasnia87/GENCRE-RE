@@ -1,0 +1,11 @@
+boilerplate_requirement,Creative final requirement
+Zoom shall provide users with the ability to disable Video Message option disabled by default,"The system shall allow users to enable or disable the Video Message option, with the option disabled by default."
+Zoom shall provide users with the ability to sign in authentication method by default,The system shall allow users to sign in using the default authentication method.
+Zoom shall provide users with the ability to enable authentication method by default,The system shall allow users to enable a default authentication method to secure access to their accounts.
+Zoom shall provide users with the ability to enable authentication method at the account level,The Zoom system shall allow users to enable an authentication method at the account level.
+Zoom shall provide users with the ability to disable visibility disabled by default,"Zoom shall provide users with a setting to enable or disable their video visibility, with the default state set to disabled."
+Webinar Reactions shall provide users with the ability to disable Webinar Reactions disabled by default,"The system shall allow users to enable or disable Webinar Reactions, with the default setting being disabled."
+Zoom shall provide users with the ability to disable Video Message option by default,The Zoom application shall allow users to disable the Video Message feature by default through the user settings interface.
+Zoom shall provide users with the ability to disable visibility by default,The system shall allow users to set their visibility status to disabled by default upon login.
+Zoom shall provide users with the ability to enable Video Message option disabled by default,"Zoom shall provide users with the capability to enable the Video Message option, which shall be disabled by default upon initial use."
+Zoom shall provide users with the ability to enable Video Message option in Zoom chat,The Zoom application shall allow users to enable the Video Message option within the Zoom chat feature.

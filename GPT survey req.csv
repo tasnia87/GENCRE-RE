@@ -1,0 +1,6 @@
+cluster_name,selected_requirement,uniqueness,quality
+Adaptive Lowlight Brightness Settings,The system shall allow users to adjust the darkness intensity of the user interface using a slider in the settings menu.,0.20708835,9
+GMT Regional Data Scheduling,"The web portal shall automatically suggest or apply geo-blocking based on detected security risks, user behavior, or regional compliance alerts.",0.5030432,9
+Windows Mode Audio Processing,The system shall provide a ‘studio authenticity mode’ that disables echo cancellation and all post-processing while using AI analysis to preserve the speaker’s natural voiceprint and prevent audio artifacts caused by environmental noise.,0.2838394,9
+Virtual Backgrounds and Filters,"The system shall automatically suggest or apply color grading and frame styles that adapt to the user’s detected facial expression or speaking tone to enhance visual communication (e.g., warm tones for friendly discussions, cool tones for professional presentations).",0.44001067,8
+Encrypted Message Bot Quotes,"The system shall automatically filter channel search results based on the user's current workspace, role, or project context, reducing search noise.",0.2918746,9
